@@ -17,7 +17,6 @@ for (const element of splitStrReversed) {
     forOfResult = { [element]: forOfResult };
 }
 
-
 console.log(reduceResult);
 console.log(forEachResult);
 console.log(forOfResult);
